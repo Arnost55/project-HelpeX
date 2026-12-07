@@ -1,5 +1,7 @@
 # 🤖 JARVIS AI - Comprehensive Development Plan
 
+> **⚠️ HISTORICAL / DISABLED — banner added 2026-12-06 (ARN-48).** This plan describes the legacy JARVIS AI monorepo (last commit `2e8f136`, 2026-08-16). The codebase migrated to `platform/` and `apps/` in the HelpeX workspace. **Do not commit new work here.** The plan content below is preserved unchanged as a historical record; "Phase 2 Active" and progress claims in it are not current state.
+
 **Status:** Phase 2 Active | MCP Foundation Implemented — Full spawn/init/disconnect/persist/auto-restore lifecycle  
 **Project Type:** Feature-Rich Native Desktop AI Assistant + PC Control System  
 **Target Platforms:** Windows 10+ (Primary), macOS 11+ (Full Feature Parity)  

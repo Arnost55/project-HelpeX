@@ -1,5 +1,7 @@
 # JARVIS Project Manifest (2026)
 
+> **⚠️ HISTORICAL / DISABLED — status verified 2026-12-06.** Legacy JARVIS AI monorepo manifest, kept for history only. Code migrated to `platform/` and `apps/` in the HelpeX workspace; do not commit new work here. The "Current Milestone: Phase 2 (Active)" log below is historical, not current state.
+
 ## 🏗️ Architecture
 - **Framework:** Electron + WebView2
 - **Persistence:** Local `config.dat` (JSON/SQLite)

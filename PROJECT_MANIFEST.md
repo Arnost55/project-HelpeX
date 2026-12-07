@@ -1,5 +1,7 @@
 # JARVIS AI — Project Manifest
 
+> **⚠️ HISTORICAL / DISABLED — status verified 2026-12-06.** Legacy JARVIS AI monorepo manifest, kept for history only. Code migrated to `platform/` and `apps/` in the HelpeX workspace; do not commit new work here. Below: the legacy architecture as it was.
+
 ## Core Architecture (5 Lines)
 
 ```

@@ -1,5 +1,7 @@
 # JARVIS AI — Desktop Intelligence Assistant
 
+> **⚠️ HISTORICAL / DISABLED — status verified 2026-12-06.** This repository is the legacy JARVIS AI monorepo. It is **disabled**: code was migrated into `platform/` (`helpex-core`, `helpex-guard`, `helpex-integrations`, `helpex-vision`, `helpex-infra`) and `apps/` (`helpex-app`, `helpex-mobile`, `helpex-web`) in the workspace at `C:\Users\arnika\Desktop\project-HelpeX`. **Do not commit new work here.** The repository is kept for history only (last commit `2e8f136`, 2026-08-16). Everything below describes the legacy codebase as it was; commands refer to this legacy tree only.
+
 A native desktop AI assistant powered by **Tauri v2** (Rust backend) and **React 18** (TypeScript frontend). Chat with multiple LLM providers, manage MCP servers, and keep your data local and private.
 
 ![Tauri](https://img.shields.io/badge/Tauri-2.0-FFC131?logo=tauri)

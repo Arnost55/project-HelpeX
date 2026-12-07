@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+> **⚠️ HISTORICAL / DISABLED — status verified 2026-12-06.** This is the legacy JARVIS AI monorepo. Code migrated to `platform/` and `apps/` in the HelpeX workspace. **Do not commit new work here** — section 5 below ("Commit & Push After Every Change") is **superseded** for this repository: it must not be used to add new features. The guidance below describes the legacy codebase as it was.
+
 **Package manager: This project uses `npm` only.** Do not use `bun`, `pnpm`, or `yarn` for any commands.
 
 Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-specific instructions as needed.
@@ -118,6 +120,8 @@ This dual-output setup means the .dll files are available for:
 - Debugging / profiling the core libraries in isolation
 
 ## 5. Commit & Push After Every Change
+
+> **SUPERSEDED 2026-12-06 (ARN-48):** This repository is disabled/historical. Do **not** use this section to commit new work here. It is retained only as a record of the legacy workflow.
 
 **After completing any code change, always commit and push immediately.**
 
